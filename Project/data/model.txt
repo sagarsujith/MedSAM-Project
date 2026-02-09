@@ -1,0 +1,8 @@
+# Facebook SAM ViT‑B Base Checkpoint
+https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth
+
+# Fine‑tuned Enhanced MedSAM (Multi‑Prompt + Fusion)
+https://drive.google.com/file/d/1Ohn3zB3rauZX7JWn2udHMfk5v7cBf4kB/view?usp=sharing
+
+# Prompt‑Fine‑tuned Enhanced MedSAM
+https://drive.google.com/file/d/1-5bEB9DJ83p7dG5nfxicE6Tsl3-Uumrg/view?usp=sharing
